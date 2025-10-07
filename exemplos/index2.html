@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+	<meta charset="UTF-8">
+	<!-- O meta contem informações de configuração e exibição do site -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>
+		Aula de HTML
+	</title>
+	<style>
+		body {
+			font-family: 'Courier New', Courier, monospace;
+			background-color: cadetblue;
+		}
+	</style>
+	<link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+	<!-- Titulos -->
+	<h1 id="titulo">Título 1</h1>
+	<h2 class="titulo">Título 2</h2>
+	<h3>Título 3</h3>
+	<h4 class="titulo">Título 4</h4>
+	<h5>Título 5</h5>
+	<h6>Título 6</h6>
+
+	<!-- Parágrafos -->
+	<p>
+		Lorem ipsum dolor sit, amet consectetur adipisicing elit. Earum velit numquam error, beatae, eum ut cupiditate
+		inventore dolorum voluptatibus qui natus ex quae repudiandae eos odit vel aliquid ad maxime?
+	</p>
+	<hr />
+	<p>
+		HTML is the standard markup language for Web pages. <br>
+		With HTML you can create your own Website. <br>
+		HTML is easy to learn - You will enjoy it!
+	</p>
+	<pre>
+    HTML is the standard markup language for Web pages. 
+
+    With <b>HTML</b> you can create your own Website. 
+    
+    HTML is easy to learn - You will enjoy it!
+    </pre>
+
+	<!-- Tags de formatação -->
+	<b>Texto em negrito</b>
+	<br>
+	<strong>Texto Importante</strong>
+	<br>
+	<i>Texto em italico</i>
+	<br>
+	<em>Texto em enfase</em>
+	<br>
+	<mark>Texto marcado</mark>
+	<br>
+	<small>Texto menor</small>
+	<br>
+	<del>Texto riscado</del>
+	<br>
+	<ins>Texto inserido</ins>
+	<br>
+	H<sub>2</sub>O
+	<br>
+	25<sup>2</sup>
+	<br><br>
+
+	<!-- Links -->
+	<a href="https://www.google.com">
+		Abrir o Google na mesma Aba
+	</a>
+	<br>
+	<a href="https://www.google.com" target="_blank">
+		Abrir o Google em um nova Aba
+	</a>
+	<br>
+	<a href="mailto:emaildestino@email.com">
+		Enviar email
+	</a>
+	<br>
+	<a href="tel:14987654321">
+		Telefonar
+	</a>
+	<br><br>
+
+	<!-- Imagens -->
+	<img src="R.jpg" width="300" height="200" alt="Texto alternativo">
+	<br><br>
+
+	<!-- Listas -->
+	<p>Bebidas disponiveis no projeto: </p>
+	<!-- Lista não ordenada -->
+	<ul>
+		<li>Café</li>
+		<li>Chá</li>
+		<li>Água</li>
+	</ul>
+
+	<p>Atividades Diárias:</p>
+	<!-- Lista ordenada -->
+	<ol type="1">
+		<li>Acordar</li>
+		<li>Estudar</li>
+		<li>Alimentar-se</li>
+	</ol>
+	<!-- Lista descritiva -->
+	<dl>
+		<dt>Café</dt>
+		<dd>- com açúcar e sem açúcar</dd>
+		<dt>Chá</dt>
+		<dd>- com açúcar e sem açúcar</dd>
+		<dt>Água</dt>
+		<dd>- gelada e sem gelo</dd>
+	</dl>
+	<br><br>
+
+	<!-- Tabelas -->
+	<table>
+		<tr>
+			<th>Cidade</th>
+			<th>Qtde Alunos</th>
+			<th>Homens</th>
+			<th>Mulheres</th>
+		</tr>
+		<tr>
+			<td>Barra Bonita</td>
+			<td>13</td>
+			<td>8</td>
+			<td>5</td>
+		</tr>
+		<tr>
+			<td>Igaraçu do Tiete</td>
+			<td>7</td>
+			<td>6</td>
+			<td>1</td>
+		</tr>
+	</table>
+	<br><br>
+	<table>
+		<thead>
+
+		</thead>
+		<tbody>
+
+		</tbody>
+	</table>
+	<br><br>
+
+	<!-- Container:
+        div
+        header
+        main
+        aside
+        footer
+        nav
+    -->
+
+	<!-- Midias -->
+	<audio controls>
+		<source src="Mr. Big - Shine (MV).mp3" type="audio/mpeg">
+	</audio>
+	<br>
+	<video width="320" height="280" controls>
+		<source src="partoba1.mp4" type="video/mp4">
+	</video>
+
+	<br><br>
+	<!-- Formulários -->
+	<form method="post" action="">
+		<!-- Campo de texto -->
+		<label for="nome">Nome:</label>
+		<input type="text" id="nome" required>
+		<br>
+		<!-- Campo de Email -->
+		<label for="email">Email:</label>
+		<input type="email" id="email" required>
+		<br>
+		<!-- Campo de Senha -->
+		<label for="senha">Senha:</label>
+		<input type="password" id="senha" required>
+		<br>
+		<!-- Campo de Números -->
+		<label for="idade">Idade:</label>
+		<input type="number" id="idade" required>
+		<br>
+		<!-- Campo de Data -->
+		<label for="data">Data de Nascimento:</label>
+		<input type="date" id="data" required>
+		<br>
+		<!-- Campo de Data e Hora -->
+		<label for="dataHora">Data de Consulta:</label>
+		<input type="datetime-local" id="dataHora" required>
+		<br>
+
+		<!-- Campo de Selação -->
+		<label for="pais">País:</label>
+		<select id="pais">
+			<option value="br">Brasil</option>
+			<option value="us">Estados Unidados</option>
+			<option value="pt">Portugal</option>
+		</select>
+
+		<!-- Checkbox -->
+		<div>
+			<input type="checkbox" id="newsletter" value="sim">
+			<label for="newsletter">Deseja receber newsletter?</label>
+		</div>
+
+		<!-- Radio -->
+		<div>
+			<label>Informe seu sexo:</label><br>
+			<div>
+				<input type="radio" name="genero" id="masculino">
+				<label for="masculino">Masculino</label>
+			</div>
+			<div>
+				<input type="radio" name="genero" id="feminino">
+				<label for="feminino">Feminino</label>
+			</div>
+			<div>
+				<input type="radio" name="genero" id="naoInformado" checked>
+				<label for="naoInformado">Não Informar</label>
+			</div>
+		</div>
+		<br>
+
+		<!-- Campo de Upload -->
+		<label for="arquivo">Arquivo</label>
+		<input type="file" id="arquivo" accept=".jpg,.png">
+		<br>
+
+		<!-- Campo Seletor de Cor -->
+		<label for="cor">Cor:</label>
+		<input type="color" id="cor">
+		<br>
+
+		<!-- Muito texto - area de texto -->
+		<label for="muitoTexto">Comentário:</label>
+		<textarea id="muitoTexto" rows="5" cols="80"></textarea>
+		<br>
+
+		<!-- Botões -->
+		<input style="background-color:red;" type="reset" value="Limpar o Formulário">
+		<input type="submit" value="Enviar Dados" title="Pressione para enviar os dados ao servidor">
+	</form>
+
+	<br><br>
+</body>
+
+</html>

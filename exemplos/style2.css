@@ -1,0 +1,58 @@
+/* Seletor universal */
+* {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* Seletor por elemento */
+body {
+    background-color: black;
+    color: white;
+}
+
+label {
+    font-size: 18px;
+}
+
+/* Seletor por classe */
+.titulo {
+    font-size: 24px;
+    color: red;
+    text-align: center;
+}
+
+/* Seletor por ID */
+#titulo {
+    font-size: 32px;
+    color: yellow;
+    text-align: end;
+}
+
+/* Seletor por atributo */
+input[type="text"] {
+    border: solid 1px #ccc;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+}
+
+/* Seletor descendente */
+div label {
+    color: blue;
+}
+
+/* Seletor de pseudo-classe */
+a {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* PROPRIEDADES CSS PRINCIPAIS */
+/* Cores e Fundos */
+.elemento {
+    color: #ff0000;  /* cor do texto */
+}
